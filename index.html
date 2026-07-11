@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>张荣荣 — 26届应届生 · 计算机科学与技术</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== 导航栏 ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">Rong<span>.</span>Z</a>
+      <ul class="nav-links">
+        <li><a href="#about">关于</a></li>
+        <li><a href="#skills">技能</a></li>
+        <li><a href="#honors">荣誉</a></li>
+        <li><a href="#projects">项目</a></li>
+        <li><a href="#contact">联系</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== Hero ===== -->
+  <section id="hero" class="hero">
+    <canvas id="particles"></canvas>
+    <div class="hero-content">
+      <div class="hero-avatar-wrap">
+        <div class="hero-avatar-ring"></div>
+        <img src="avatar.jpg" alt="张荣荣" class="hero-avatar">
+      </div>
+      <div class="hero-badge">2026 届应届生</div>
+      <h1 class="hero-name">
+        <span class="hero-name-line">你好，我是</span>
+        <span class="hero-name-gradient">张荣荣</span>
+      </h1>
+      <p class="hero-subtitle">计算机科学与技术 · 本科</p>
+      <p class="hero-desc">
+        热爱技术，专注后端开发与 AI 应用<br>
+        致力于用工程化思维解决真实问题
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn-primary">
+          <span>查看项目</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#contact" class="btn-outline">联系我</a>
+        <a href="mailto:2047164559@qq.com" class="btn-ghost">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 4-10 7L2 4"/></svg>
+          邮件
+        </a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>向下滚动</span>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+    </div>
+  </section>
+
+  <!-- ===== 关于我 (Bento) ===== -->
+  <section id="about" class="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">ABOUT</span>
+        <h2 class="section-title">关于我</h2>
+      </div>
+
+      <div class="bento-grid">
+        <!-- 教育背景 -->
+        <div class="bento-card reveal">
+          <div class="bento-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 3 3 6 3s6-1 6-3v-5"/></svg>
+          </div>
+          <h3>教育背景</h3>
+          <p class="bento-meta">计算机科学与技术 · 2026届本科</p>
+          <div class="bento-tags">
+            <span>计算机操作系统</span><span>计算机网络</span><span>MySQL 数据库</span>
+            <span>Python 开发</span><span>软件工程</span>
+          </div>
+          <p class="bento-desc">主修计算机核心课程，熟悉软件开发流程、网络架构、数据库设计与 Python 基础编程，具备扎实的计算机科学理论基础。</p>
+        </div>
+
+        <!-- 校园经历 -->
+        <div class="bento-card reveal">
+          <div class="bento-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          </div>
+          <h3>校园经历</h3>
+          <p class="bento-meta">院体育部 · 赛事组织负责人</p>
+          <p class="bento-desc">独立统筹全院篮球联赛，完成赛程规划、场地协调与物资筹备，协调多方需求、化解赛事矛盾，具备优秀的沟通协调与统筹执行能力。</p>
+        </div>
+
+        <!-- 求职意向 -->
+        <div class="bento-card reveal">
+          <div class="bento-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M8 7V5a2 2 0 012-2h4a2 2 0 012 2v2"/></svg>
+          </div>
+          <h3>求职意向</h3>
+          <p class="bento-meta">软件开发工程师 / 后端开发</p>
+          <div class="bento-tags">
+            <span>Java</span><span>Python</span><span>MySQL</span><span>Spring Boot</span>
+          </div>
+          <p class="bento-desc">期望加入技术氛围浓厚的团队，在实际项目中快速成长，持续为产品创造价值。</p>
+        </div>
+
+        <!-- 快速数据 -->
+        <div class="bento-card bento-stats reveal">
+          <div class="stat-item">
+            <span class="stat-number">5+</span>
+            <span class="stat-label">主修课程方向</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-number">2</span>
+            <span class="stat-label">完整项目经历</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-number">4</span>
+            <span class="stat-label">学业荣誉奖项</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-number">4</span>
+            <span class="stat-label">技能证书认证</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 技能栈 ===== -->
+  <section id="skills" class="skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">SKILLS</span>
+        <h2 class="section-title">技术栈</h2>
+      </div>
+
+      <div class="skills-blocks">
+        <!-- 后端 -->
+        <div class="skill-block reveal">
+          <h3 class="skill-block-title">后端开发</h3>
+          <div class="skill-rings">
+            <div class="skill-ring" data-percent="75">
+              <svg viewBox="0 0 120 120">
+                <circle class="ring-bg" cx="60" cy="60" r="52"/>
+                <circle class="ring-fill" cx="60" cy="60" r="52"/>
+              </svg>
+              <div class="ring-label">
+                <span class="ring-name">Java</span>
+                <span class="ring-pct">75%</span>
+              </div>
+            </div>
+            <div class="skill-ring" data-percent="70">
+              <svg viewBox="0 0 120 120">
+                <circle class="ring-bg" cx="60" cy="60" r="52"/>
+                <circle class="ring-fill" cx="60" cy="60" r="52"/>
+              </svg>
+              <div class="ring-label">
+                <span class="ring-name">Spring Boot</span>
+                <span class="ring-pct">70%</span>
+              </div>
+            </div>
+            <div class="skill-ring" data-percent="72">
+              <svg viewBox="0 0 120 120">
+                <circle class="ring-bg" cx="60" cy="60" r="52"/>
+                <circle class="ring-fill" cx="60" cy="60" r="52"/>
+              </svg>
+              <div class="ring-label">
+                <span class="ring-name">MySQL</span>
+                <span class="ring-pct">72%</span>
+              </div>
+            </div>
+            <div class="skill-ring" data-percent="78">
+              <svg viewBox="0 0 120 120">
+                <circle class="ring-bg" cx="60" cy="60" r="52"/>
+                <circle class="ring-fill" cx="60" cy="60" r="52"/>
+              </svg>
+              <div class="ring-label">
+                <span class="ring-name">Python</span>
+                <span class="ring-pct">78%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 前端&工具 -->
+        <div class="skill-block reveal">
+          <h3 class="skill-block-title">前端 & 工程工具</h3>
+          <div class="skill-bars-compact">
+            <div class="skill-bar-item">
+              <div class="skill-bar-info"><span>HTML / CSS / JS</span><span>70%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" style="--w:70%"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-info"><span>Vue.js</span><span>55%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" style="--w:55%"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-info"><span>Git / GitHub</span><span>68%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" style="--w:68%"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-info"><span>Linux / Docker</span><span>45%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" style="--w:45%"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 项目技术 & AI 工具 -->
+        <div class="skill-block reveal">
+          <h3 class="skill-block-title">🔧 项目用到的框架 & 服务</h3>
+          <p class="skill-block-hint">两个项目实际使用的技术栈，点击跳转官方文档</p>
+          <div class="skill-tags-flow">
+            <a href="https://springdoc.cn/spring-boot/" target="_blank" rel="noopener">Spring Boot 3.5</a>
+            <a href="https://baomidou.com/" target="_blank" rel="noopener">MyBatis-Plus</a>
+            <a href="https://springdoc.cn/spring-ai/" target="_blank" rel="noopener">Spring AI</a>
+            <a href="https://www.runoob.com/mysql/mysql-tutorial.html" target="_blank" rel="noopener">MySQL</a>
+            <a href="https://ai.baidu.com/tech/ocr" target="_blank" rel="noopener">百度 OCR API</a>
+            <a href="https://help.aliyun.com/zh/model-studio/" target="_blank" rel="noopener">阿里百炼 DashScope</a>
+            <a href="https://modelcontextprotocol.info/zh-cn/docs/" target="_blank" rel="noopener">MCP 协议</a>
+            <a href="https://www.ruanyifeng.com/blog/2018/07/json_web_token-tutorial.html" target="_blank" rel="noopener">JWT 认证</a>
+          </div>
+        </div>
+
+        <div class="skill-block reveal">
+          <h3 class="skill-block-title">🤖 AI 提效工具</h3>
+          <p class="skill-block-hint">日常开发中使用的 AI 编程助手</p>
+          <div class="skill-tags-flow">
+            <a href="https://cursor.zone/index.html" target="_blank" rel="noopener">Cursor</a>
+            <a href="https://docs.anthropic.com/zh-CN/" target="_blank" rel="noopener">Claude API</a>
+            <a href="https://docs.github.com/zh/copilot" target="_blank" rel="noopener">GitHub Copilot</a>
+            <a href="https://code.visualstudio.com/docs?lang=zh-cn" target="_blank" rel="noopener">VS Code</a>
+            <a href="https://www.runoob.com/git/git-tutorial.html" target="_blank" rel="noopener">Git</a>
+            <a href="https://www.runoob.com/docker/docker-tutorial.html" target="_blank" rel="noopener">Docker</a>
+            <a href="https://www.runoob.com/postman/postman-tutorial.html" target="_blank" rel="noopener">Postman</a>
+          </div>
+        </div>
+
+        <div class="skill-block reveal">
+          <h3 class="skill-block-title">📋 后端 & 掌握的技术</h3>
+          <p class="skill-block-hint">课程所学与备战面试的核心知识点，点击查看知识库</p>
+          <div class="skill-tags-flow">
+            <a href="https://www.liaoxuefeng.com/wiki/1252599548343744" target="_blank" rel="noopener">Java SE 核心</a>
+            <a href="https://springdoc.cn/spring-framework/" target="_blank" rel="noopener">Spring MVC</a>
+            <a href="https://www.runoob.com/redis/redis-tutorial.html" target="_blank" rel="noopener">Redis</a>
+            <a href="https://www.runoob.com/maven/maven-tutorial.html" target="_blank" rel="noopener">Maven</a>
+            <a href="https://www.runoob.com/linux/linux-tutorial.html" target="_blank" rel="noopener">Linux 基础</a>
+            <a href="https://developer.mozilla.org/zh-CN/docs/Web/HTTP" target="_blank" rel="noopener">HTTP / HTTPS</a>
+            <a href="https://refactoringguru.cn/design-patterns" target="_blank" rel="noopener">设计模式</a>
+            <a href="https://www.hello-algo.com/" target="_blank" rel="noopener">数据结构与算法</a>
+            <a href="https://www.runoob.com/w3cnote/summary-of-network.html" target="_blank" rel="noopener">计算机网络</a>
+            <a href="https://www.runoob.com/linux/linux-command.html" target="_blank" rel="noopener">操作系统</a>
+            <a href="https://www.runoob.com/w3cnote/restful-architecture.html" target="_blank" rel="noopener">RESTful API 设计</a>
+            <a href="https://www.liaoxuefeng.com/wiki/1252599548343744/1255943750561472" target="_blank" rel="noopener">多线程与并发</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 荣誉 & 证书 ===== -->
+  <section id="honors" class="honors">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">HONORS</span>
+        <h2 class="section-title">荣誉 & 证书</h2>
+      </div>
+
+      <div class="honors-block reveal">
+        <h3 class="honors-block-title">🏆 学业奖项</h3>
+        <div class="honors-bento">
+          <div class="honor-item">
+            <div class="honor-glow">🎖️</div>
+            <span class="honor-item-name">校级奖学金</span>
+          </div>
+          <div class="honor-item">
+            <div class="honor-glow">⭐</div>
+            <span class="honor-item-name">三好学生</span>
+          </div>
+          <div class="honor-item">
+            <div class="honor-glow">📈</div>
+            <span class="honor-item-name">学业优秀奖</span>
+          </div>
+          <div class="honor-item honor-featured">
+            <div class="honor-glow">🎓</div>
+            <span class="honor-item-name">校级优秀毕业生</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="honors-block reveal">
+        <h3 class="honors-block-title">📜 技能证书</h3>
+        <div class="honors-bento">
+          <div class="honor-item">
+            <div class="honor-glow">🇬🇧</div>
+            <span class="honor-item-name">英语四级 CET-4</span>
+          </div>
+          <div class="honor-item">
+            <div class="honor-glow">💻</div>
+            <span class="honor-item-name">计算机二级 MS Office</span>
+          </div>
+          <div class="honor-item honor-featured">
+            <div class="honor-glow">📱</div>
+            <span class="honor-item-name">鸿蒙应用开发者认证</span>
+          </div>
+          <div class="honor-item">
+            <div class="honor-glow">🎙️</div>
+            <span class="honor-item-name">普通话二级乙等</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 项目经历 ===== -->
+  <section id="projects" class="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">PROJECTS</span>
+        <h2 class="section-title">项目经历</h2>
+      </div>
+
+      <div class="project-list">
+        <!-- 停车场管理系统 -->
+        <div class="project-row reveal">
+          <div class="project-num">01</div>
+          <div class="project-card-main">
+            <div class="project-card-top">
+              <div class="project-info">
+                <h3>停车场管理系统</h3>
+                <p class="project-role">全栈开发 · Spring Boot + MyBatis-Plus</p>
+                <p class="project-desc">
+                  智能化停车场管理平台，集成百度 OCR 车牌识别，涵盖车位管理、车辆进出登记、费用结算、用户论坛等 11 个功能模块。
+                </p>
+                <ul class="project-features">
+                  <li>车位状态实时监控与可视化展示，支持车位预约与动态分配</li>
+                  <li>车辆进出自动登记，百度 OCR 识别车牌号并记录入场/离场时间</li>
+                  <li>停车费用自动计算，支持多种计费规则配置与结算统计</li>
+                  <li>用户社区论坛模块，支持发帖、评论、点赞及管理后台审核</li>
+                  <li>JWT Token 身份认证 + 角色权限控制，保障多层级数据安全</li>
+                </ul>
+                <div class="project-tech">
+                  <span>Spring Boot</span><span>MyBatis-Plus</span><span>MySQL</span><span>百度OCR</span><span>JWT</span>
+                </div>
+              </div>
+              <div class="project-stats-col">
+                <div class="project-stat">
+                  <span class="ps-num">15</span>
+                  <span class="ps-label">Controller</span>
+                </div>
+                <div class="project-stat">
+                  <span class="ps-num">13</span>
+                  <span class="ps-label">核心实体</span>
+                </div>
+                <div class="project-stat">
+                  <span class="ps-num">11</span>
+                  <span class="ps-label">功能模块</span>
+                </div>
+              </div>
+            </div>
+            <div class="project-card-bottom">
+              <div class="code-preview">
+                <div class="code-dots"><span></span><span></span><span></span></div>
+                <pre><code>parking-system/
+├── controller/    <em>15个 · RESTful API</em>
+├── service/       <em>核心业务逻辑层</em>
+├── entity/        <em>13个ORM实体映射</em>
+├── mapper/        <em>MyBatis-Plus数据访问</em>
+├── config/        <em>JWT认证 · 安全配置</em>
+└── ocr/           <em>百度OCR车牌识别集成</em></code></pre>
+              </div>
+              <div class="project-highlight">
+                <span class="highlight-label">亮点</span>
+                <span>集成百度 OCR 实现<em>车牌自动识别</em>，完整覆盖停车场全业务流程</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 商城购课系统 -->
+        <div class="project-row reveal">
+          <div class="project-num">02</div>
+          <div class="project-card-main">
+            <div class="project-card-top">
+              <div class="project-info">
+                <h3>商城购课系统</h3>
+                <p class="project-role">全栈开发 · Spring Boot 3.5 + AI</p>
+                <p class="project-desc">
+                  AI 驱动型商城购课平台，集成阿里百炼 DashScope 大模型，实现智能客服对话、RAG 知识库问答、MCP 多模态工具调用与 TTS 文本转语音。
+                </p>
+                <ul class="project-features">
+                  <li>基于 DashScope 大模型实现流式 AI 对话，支持自定义 System Prompt 角色设定</li>
+                  <li>RAG 检索增强生成：PDF 文档向量化存入 VectorStore，用户提问检索 Top-K 相似文档后由 LLM 合成回答</li>
+                  <li>MCP 客户端集成工具调用，支持 20 轮对话记忆窗口，实现上下文连续多轮交互</li>
+                  <li>文本转语音（TTS）：调用 CosyVoice 模型将 AI 回复实时合成为语音输出</li>
+                  <li>用户模块：手机号快捷登录 + MyBatis-Plus ORM 映射，统一 ResponseResult 响应封装</li>
+                </ul>
+                <div class="project-tech">
+                  <span>Spring Boot 3.5</span><span>Spring AI</span><span>MyBatis-Plus</span><span>阿里百炼</span><span>RAG</span><span>MCP</span>
+                </div>
+              </div>
+              <div class="project-stats-col">
+                <div class="project-stat">
+                  <span class="ps-num">6</span>
+                  <span class="ps-label">Controller</span>
+                </div>
+                <div class="project-stat">
+                  <span class="ps-num">5</span>
+                  <span class="ps-label">核心功能</span>
+                </div>
+                <div class="project-stat">
+                  <span class="ps-num">AI</span>
+                  <span class="ps-label">大模型驱动</span>
+                </div>
+              </div>
+            </div>
+            <div class="project-card-bottom">
+              <div class="code-preview">
+                <div class="code-dots"><span></span><span></span><span></span></div>
+                <pre><code>mall-system/
+├── controller/    <em>6个 · RESTful API</em>
+├── ai/
+│   ├── chat/      <em>DashScope大模型对话</em>
+│   ├── rag/       <em>PDF向量检索增强生成</em>
+│   └── mcp/       <em>多模态工具调用·记忆</em>
+├── tts/           <em>CosyVoice文本转语音</em>
+├── service/       <em>用户·课程业务逻辑</em>
+└── config/        <em>向量存储·PDF解析</em></code></pre>
+              </div>
+              <div class="project-highlight">
+                <span class="highlight-label">亮点</span>
+                <span>集成<em>阿里百炼大模型</em>实现智能对话与知识库检索，PDF 文档向量化后支持<em>语义搜索问答</em></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 联系我 ===== -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">CONTACT</span>
+        <h2 class="section-title">联系我</h2>
+      </div>
+
+      <div class="contact-grid reveal">
+        <div class="contact-card">
+          <h3>联系方式</h3>
+          <a class="contact-row" href="mailto:2047164559@qq.com">
+            <span class="contact-icon-box">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 4-10 7L2 4"/></svg>
+            </span>
+            <span>2047164559@qq.com</span>
+            <svg class="contact-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg>
+          </a>
+          <a class="contact-row" href="mailto:15390724291@163.com">
+            <span class="contact-icon-box">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 4-10 7L2 4"/></svg>
+            </span>
+            <span>15390724291@163.com</span>
+            <svg class="contact-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg>
+          </a>
+          <a class="contact-row" href="tel:15309724291">
+            <span class="contact-icon-box">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            </span>
+            <span>15309724291</span>
+            <svg class="contact-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg>
+          </a>
+          <div class="contact-platforms">
+            <a class="platform-pill" href="https://www.zhipin.com/web/geek/recommend" target="_blank">Boss 直聘</a>
+            <a class="platform-pill" href="https://maimai.cn" target="_blank">脉脉</a>
+            <a class="platform-pill" href="https://www.zhaopin.com" target="_blank">智联招聘</a>
+            <a class="platform-pill" href="https://www.51job.com" target="_blank">前程无忧</a>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <h3>给我留言</h3>
+          <form id="messageForm" class="contact-form">
+            <div class="form-group">
+              <input type="text" id="formName" placeholder="你的名字" required>
+            </div>
+            <div class="form-group">
+              <input type="email" id="formEmail" placeholder="你的邮箱" required>
+            </div>
+            <div class="form-group">
+              <textarea id="formMessage" rows="4" placeholder="想说点什么……" required></textarea>
+            </div>
+            <button type="submit" class="btn-primary btn-full">
+              <span>发送留言</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+          </form>
+          <p id="formFeedback" class="form-feedback"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 页脚 ===== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <span class="footer-logo">Rong.Z</span>
+      <p>© 2026 张荣荣 · 保持学习，持续成长</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
